@@ -34,7 +34,7 @@ namespace NgocTien
 ``` -->
 
 <p align="center">
-  Hi, I'm Đặng Ngọc Tiến, a Java Backend Developer from Vietnam
+  Hi, I'm Đặng Ngọc Tiến, a Java Backend Developer with 4+ years of experience from Vietnam
   <br>
   💼 Building scalable microservices & enterprise systems with Java, Spring Boot, Kafka, PostgreSQL, and Oracle
   <br>
