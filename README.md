@@ -60,7 +60,7 @@ namespace NgocTien
     <img src="https://www.vectorlogo.zone/logos/github/github-tile.svg" alt="Github" height="30" width="30">
   </a>
   
-  <a href="mailto:kayonkiu@gmail.com">
+  <a href="mailto:dntienes@gmail.com">
     <img src="https://www.vectorlogo.zone/logos/google/google-icon.svg" alt="Google" height="30" width="30">
   </a>
 	
