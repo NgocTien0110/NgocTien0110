@@ -34,17 +34,19 @@ namespace NgocTien
 ``` -->
 
 <p align="center">
-  Hi, I'm Đặng Ngọc Tiến, Software Developer from VietNam
+  Hi, I'm Đặng Ngọc Tiến, a Java Backend Developer from Vietnam
   <br>
-  🔬 I am currently a student majoring in Software Engineering at the VNUHCM-University Of Science
+  💼 Building scalable microservices & enterprise systems with Java, Spring Boot, Kafka, PostgreSQL, and Oracle
   <br>
-  💻 I love writing code and learn anythings about it
+  🎓 Software Engineering graduate from VNUHCM - University of Science
   <br>
-  💬 Ask me anything about from <a href="https://www.messenger.com/t/100010236849238" title="Issues">Here</a>
+  💻 Passionate about writing clean code, optimizing backend performance, and exploring new technologies
   <br>
-  📫 How to reach me: <a href="mailto: dntien20@clc.fitus.edu.vn"> <a href="mailto: dntienes@gmail.com"> dntienes@gmail.com</a>
+  💬 Feel free to reach out on <a href="https://www.messenger.com/t/100010236849238" title="Messenger">Messenger</a>
   <br>
-  🪐 Website: https://ngoctien.vercel.app/
+  📫 Email: <a href="mailto:dntienes@gmail.com">dntienes@gmail.com</a>
+  <br>
+  🪐 Portfolio: <a href="https://ngoctien.vercel.app/">ngoctien.vercel.app</a>
 </p>
 
 ## <p align="center">You can reach me at 🌹</p>
