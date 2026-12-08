@@ -46,7 +46,7 @@ namespace NgocTien
   <br>
   📫 Email: <a href="mailto:dntienes@gmail.com">dntienes@gmail.com</a>
   <br>
-  🪐 Portfolio: <a href="https://ngoctien.vercel.app/">ngoctien.vercel.app</a>
+  🪐 Portfolio: <a href="https://ngoctien.me/">ngoctien.me</a>
 </p>
 
 ## <p align="center">You can reach me at 🌹</p>
